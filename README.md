@@ -1,4 +1,4 @@
-![A figure above a blue city, looking out at a floating knot](./banner.jpg)
+![A solitary figure overlooking the city at blue hour](./skyline.jpg)
 
 # Damian Januszyk
 
